@@ -1,2 +1,2 @@
-# Homelab-Setup
-This is for documenting my homelab, networking setup, problems encountered and troubleshootings
+# Homelab Documentation
+still lazy to type it all here, maybe starting with my networking first
